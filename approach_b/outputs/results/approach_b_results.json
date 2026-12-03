@@ -1,0 +1,91 @@
+{
+  "approach": "Approach B (Fine-Tuned MobileNetV2)",
+  "device": "cuda",
+  "best_hyperparameters": {
+    "learning_rate": 0.001,
+    "best_epoch": 12,
+    "freeze_warmup_epochs": 3,
+    "best_val_accuracy": 0.9973333333333333
+  },
+  "timings_seconds": {
+    "mobilenet_training_time": 110.69471013499992,
+    "avg_processing_time_per_test_image": 0.011116083821336966
+  },
+  "test_metrics": {
+    "accuracy": 0.9853333333333333,
+    "per_class": {
+      "Tomato___healthy": {
+        "precision": 1.0,
+        "recall": 0.9933333333333333,
+        "f1_score": 0.9966555183946488,
+        "support": 150
+      },
+      "Tomato___Bacterial_spot": {
+        "precision": 0.9933774834437086,
+        "recall": 1.0,
+        "f1_score": 0.9966777408637874,
+        "support": 150
+      },
+      "Tomato___Early_blight": {
+        "precision": 0.9795918367346939,
+        "recall": 0.96,
+        "f1_score": 0.9696969696969697,
+        "support": 150
+      },
+      "Tomato___Late_blight": {
+        "precision": 0.9733333333333334,
+        "recall": 0.9733333333333334,
+        "f1_score": 0.9733333333333334,
+        "support": 150
+      },
+      "Tomato___Septoria_leaf_spot": {
+        "precision": 0.9803921568627451,
+        "recall": 1.0,
+        "f1_score": 0.9900990099009901,
+        "support": 150
+      }
+    },
+    "macro_avg": {
+      "precision": 0.9853389620748961,
+      "recall": 0.9853333333333334,
+      "f1_score": 0.9852925144379459
+    },
+    "confusion_matrix": [
+      [
+        149,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        150,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        144,
+        3,
+        2
+      ],
+      [
+        0,
+        0,
+        3,
+        146,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        150
+      ]
+    ]
+  }
+}
